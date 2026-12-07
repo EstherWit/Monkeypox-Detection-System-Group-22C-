@@ -30,6 +30,5 @@ The classification itself works offline. The explanation needs an internet conne
 
 1. Clone the repository and open it in Android Studio.
 2. Let Gradle sync.
-3. Add your own DeepSeek API key: [add: the exact place the key goes once it is set up, and do not commit the key itself]
 4. Run the app on a phone or an emulator.
 
